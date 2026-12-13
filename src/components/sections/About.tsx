@@ -18,7 +18,7 @@ export function About() {
               <div data-scroll="drift">
                 <div className="card group overflow-hidden p-2.5">
                   <Image
-                    src="/images/about-photo.webp"
+                    src="/images/about-headshot.webp"
                     alt="Karthik Reddy Yalala"
                     width={560}
                     height={700}
