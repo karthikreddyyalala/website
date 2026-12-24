@@ -6,6 +6,9 @@ import { Play, X } from "lucide-react";
 
 type Video = { src: string; poster: string; title: string };
 
+/** YouTube demos are an iframe, mounted only once the dialog opens; files are a <video>. */
+const isEmbed = (src: string) => src.startsWith("https://www.youtube-nocookie.com/embed/");
+
 // One dialog for the whole page; any trigger opens it with this event.
 const OPEN_EVENT = "video-dialog:open";
 
@@ -62,7 +65,8 @@ export function VideoPreview(video: Video) {
   }, [armed]);
 
   const start = () => {
-    if (!canPreview()) return;
+    // No hover loop for embeds: nothing is requested from YouTube until the click.
+    if (isEmbed(video.src) || !canPreview()) return;
     hovering.current = true;
     if (ref.current) play(ref.current);
     else setArmed(true);
@@ -150,7 +154,7 @@ export function VideoDialog() {
   }, []);
 
   // Fires for Esc, the close button and backdrop clicks alike.
-  // Unmounting the <video> is what stops playback.
+  // Unmounting the <video> or <iframe> is what stops playback.
   const onClose = () => {
     setVideo(null);
     document.documentElement.style.overflow = "";
@@ -184,15 +188,26 @@ export function VideoDialog() {
               </button>
             </div>
           </div>
-          <video
-            src={video.src}
-            poster={video.poster}
-            controls
-            autoPlay
-            playsInline
-            preload="auto"
-            className="aspect-video w-full rounded-[12px] border border-white/10 bg-black"
-          />
+          {isEmbed(video.src) ? (
+            <iframe
+              src={video.src}
+              title={video.title}
+              allow="autoplay; encrypted-media; picture-in-picture; fullscreen"
+              allowFullScreen
+              referrerPolicy="strict-origin-when-cross-origin"
+              className="aspect-video w-full rounded-[12px] border border-white/10 bg-black"
+            />
+          ) : (
+            <video
+              src={video.src}
+              poster={video.poster}
+              controls
+              autoPlay
+              playsInline
+              preload="auto"
+              className="aspect-video w-full rounded-[12px] border border-white/10 bg-black"
+            />
+          )}
         </div>
       )}
     </dialog>

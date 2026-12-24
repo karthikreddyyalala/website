@@ -4,7 +4,7 @@ import { Reveal } from "../ui/Reveal";
 import { ShowcaseStage } from "../ui/Fx";
 import { projects, type Project } from "@/content/projects";
 import { VideoPreview, VideoTrigger } from "../ui/VideoDialog";
-import { Github, Globe, Play } from "lucide-react";
+import { Github, Globe, Package, Play } from "lucide-react";
 import { TechTag } from "../ui/TechTag";
 
 /** Product screenshot, styled to match the video preview. Links to the live site when there is one. */
@@ -101,12 +101,18 @@ export function Work() {
                   ))}
                 </ul>
 
-                {(p.github || p.live || p.video) && (
+                {(p.github || p.pypi || p.live || p.video) && (
                   <div className="mt-4 flex flex-wrap gap-x-5 gap-y-2">
                     {p.github && (
                       <a href={p.github} target="_blank" rel="noopener noreferrer" className={link}>
                         <Github />
                         GitHub
+                      </a>
+                    )}
+                    {p.pypi && (
+                      <a href={p.pypi} target="_blank" rel="noopener noreferrer" className={link}>
+                        <Package />
+                        PyPI
                       </a>
                     )}
                     {p.live && (
