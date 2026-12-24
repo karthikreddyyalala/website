@@ -8,9 +8,10 @@ export type Project = {
   image?: string;
   github?: string;
   live?: string;
+  pypi?: string;
   featured: boolean;
   badge?: string;
-  /** Self-hosted demo. Plays in an on-page dialog. */
+  /** Demo that plays in an on-page dialog. `src` is a self-hosted file or a youtube-nocookie embed URL. */
   video?: { src: string; poster: string };
 };
 
@@ -25,6 +26,21 @@ export const projects: Project[] = [
     github: "https://github.com/karthikreddyyalala/Crucible",
     live: "https://dvbk879zy1q2l.cloudfront.net",
     video: { src: "/videos/crucible-launch.mp4", poster: "/images/projects/crucible-poster.webp" },
+    featured: true,
+  },
+  {
+    id: "evals",
+    title: "Evals",
+    year: "2026",
+    tagline: "An open-source Python package that tests your AI app before you ship it.",
+    body: "A support agent can quote the refund policy correctly, then refund an order the policy does not allow. Evals reads your project, drafts a test plan from a cited knowledge base of 38 evaluation methods, and runs the checks you write on your real application. A forbidden tool call is stopped before it runs, and a regression from the accepted version fails CI. Then ky-evals mutate tests the tests: it plants faults in recorded results and lists the ones your suite would miss. On my own refund agent, 10 of the 12 tests it had passed still passed with a blank reply.",
+    tech: ["Python", "GitHub Actions", "PyPI", "Ollama"],
+    github: "https://github.com/karthikreddyyalala/Evals",
+    pypi: "https://pypi.org/project/ky-evals/",
+    video: {
+      src: "https://www.youtube-nocookie.com/embed/kNBiYrG9tE4?autoplay=1&rel=0&playsinline=1",
+      poster: "/images/projects/evals-poster.webp",
+    },
     featured: true,
   },
   {
