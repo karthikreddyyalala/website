@@ -61,6 +61,16 @@ export function CaseStudy() {
 
                   <div className="min-w-0 md:col-span-8">
                     <p className="prose-body text-[17px]">{init.summary}</p>
+                    {init.live && (
+                      <a
+                        href={init.live.href}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="icon-link mt-4 text-[14.5px] font-bold text-[var(--signal)]"
+                      >
+                        {init.live.label}
+                      </a>
+                    )}
 
                     {init.pipeline && (
                       <div data-scroll="rise" className="card mt-8 p-6 md:p-7">
