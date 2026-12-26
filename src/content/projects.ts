@@ -33,7 +33,7 @@ export const projects: Project[] = [
     title: "Evals",
     year: "2026",
     tagline: "An open-source Python package that tests your AI app before you ship it.",
-    body: "A support agent can quote the refund policy correctly, then refund an order the policy does not allow. Evals reads your project, drafts a test plan from a cited knowledge base of 38 evaluation methods, and runs the checks you write on your real application. A forbidden tool call is stopped before it runs, and a regression from the accepted version fails CI. Then ky-evals mutate tests the tests: it plants faults in recorded results and lists the ones your suite would miss. On my own refund agent, 10 of the 12 tests it had passed still passed with a blank reply.",
+    body: "A support agent can quote the refund policy correctly, then refund an order the policy does not allow. Evals reads your project, drafts a test plan from a cited knowledge base of 42 evaluation methods, and runs the checks you write on your real application. A forbidden tool call is stopped before it runs, and a regression from the accepted version fails CI. Then ky-evals mutate tests the tests: it plants faults in recorded results and lists the ones your suite would miss. On my own refund agent, 10 of the 12 tests it had passed still passed with a blank reply.",
     tech: ["Python", "GitHub Actions", "PyPI", "Ollama"],
     github: "https://github.com/karthikreddyyalala/Evals",
     live: "https://evals.karthikreddy.dev",
