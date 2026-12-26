@@ -219,7 +219,5 @@ export const caseStudy = {
     forWhom: "Delivered to the VP of Customer Experience",
     body: "Alongside the engineering work, I joined the weekly Customer Experience meetings. I took the initiative to investigate how AI is reshaping the way customers choose a car rental provider. I ran a competitive analysis across the company and its competitors using public customer data, and delivered a written report with findings and recommendations. I also thought a real-time view of public customer sentiment would be useful for the team, so I built a prototype social listening dashboard that aggregates reviews across Google, Trustpilot, the App Store, Google Play, and Reddit, surfacing sentiment trends and billing dispute patterns in one place.",
     note: "",
-    liveLink: "https://cx-dashboard-backend-production.up.railway.app/",
-    liveLinkLabel: "View the prototype dashboard",
   },
 } as const;
