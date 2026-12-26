@@ -131,16 +131,6 @@ export function CaseStudy() {
                     {caseStudy.research.note}
                   </p>
                 )}
-                {caseStudy.research.liveLink && (
-                  <a
-                    href={caseStudy.research.liveLink}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="icon-link mt-4 text-[14.5px] font-bold text-[var(--signal)]"
-                  >
-                    {caseStudy.research.liveLinkLabel}
-                  </a>
-                )}
               </div>
             </div>
           </div>
