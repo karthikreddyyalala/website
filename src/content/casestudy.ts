@@ -32,6 +32,8 @@ export type Initiative = {
    */
   aside?: string;
   outcomes?: string[];
+  /** Public page where the work can be tried. */
+  live?: { href: string; label: string };
 };
 
 export const caseStudy = {
@@ -56,7 +58,8 @@ export const caseStudy = {
       index: "01",
       title: "Multilingual knowledge search service",
       summary:
-        "A production RAG service over brand documentation, built end to end: retrieval, generation, guardrails, caching, and the analytics to prove it earns its place. Ask a question in English, French, or Spanish and it returns a grounded answer with source citations. A two-layer cache (exact-match and semantic) on DynamoDB sits in front of retrieval, so an identical or reworded question comes back in a fraction of the time and skips the model call entirely, which cuts cost and latency. Rate limiting and request guardrails protect the entry point, CloudWatch instruments the whole path, and a feedback-analytics dashboard gives the team a live read on whether answers are actually helping people. I owned the architecture, the API, and both ends of the stack.",
+        "The AI search now live to the public on avis.com. I built its core during my internship and handed it to the Avis team, who added content, made security updates and launched it. It is a RAG service over brand documentation: retrieval, generation, guardrails, caching, and the analytics to prove it earns its place. Ask a question in English, French, or Spanish and it returns a grounded answer with source citations. A two-layer cache (exact-match and semantic) on DynamoDB sits in front of retrieval, so an identical or reworded question comes back in a fraction of the time and skips the model call entirely, which cuts cost and latency. Rate limiting and request guardrails protect the entry point, CloudWatch instruments the whole path, and a feedback-analytics dashboard gives the team a live read on whether answers are actually helping people. During the internship I designed the architecture and the API and worked on both ends of the stack.",
+      live: { href: "https://www.avis.com/en/customer-service/faqs", label: "Try the search on avis.com" },
       tech: [
         "AWS Lambda",
         "API Gateway",
@@ -97,7 +100,8 @@ export const caseStudy = {
         "Scored retrieval and grounding on a fixed evaluation set to catch regressions early",
         "Hardened end to end with unit and adversarial suites covering injection, PII, and off-domain queries",
         "Built a feedback-analytics dashboard to measure real impact on users",
-        "Projected 100 engineering hours saved once live",
+        "Now live to the public on the avis.com FAQ page",
+        "Projected 100 engineering hours saved",
         "Projected $1M+ annual savings; architected to serve millions of customers",
       ],
     },
