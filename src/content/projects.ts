@@ -45,6 +45,20 @@ export const projects: Project[] = [
     featured: true,
   },
   {
+    id: "tokensight",
+    title: "TokenSight",
+    year: "2026",
+    tagline: "Your AI bill tells you how much you spent. TokenSight shows you why.",
+    body: "When AI spend triples in a day, the total on the invoice doesn't explain it. TokenSight breaks the cost down by model, project and tool, flags the day it jumped, finds prompts you keep sending again, and prices your requests on cheaper models. The result fits in a one-page savings report. Usage comes in from an uploaded export, an ingest API, a sync of your Claude Code logs, or a gateway for OpenAI and Anthropic calls, which I have only tested against a fake provider so far. On my own logs, 11,124 messages and 2.67 billion tokens matched a separate count exactly. It runs on your own machine, and the demo film uses sample data.",
+    tech: ["Next.js", "React", "TypeScript", "SQLite", "Vitest", "Playwright"],
+    live: "https://tokensight.karthikreddy.dev",
+    video: {
+      src: "https://www.youtube-nocookie.com/embed/JzWTlrO8sYM?autoplay=1&rel=0&playsinline=1",
+      poster: "/images/projects/tokensight-poster.webp",
+    },
+    featured: true,
+  },
+  {
     id: "tagalong",
     title: "TagAlong",
     year: "2026",
