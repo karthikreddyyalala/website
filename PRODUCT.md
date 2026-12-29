@@ -39,7 +39,7 @@ He has already shipped production AI systems at a Fortune 500 company (four init
 
 ## Evidence on Hand
 
-- Portrait: `public/images/profile.webp`, `public/images/about-photo.webp`.
+- Portrait: `public/images/hero-headshot.webp`, `public/images/about-headshot.webp`.
 - Project screenshots and posters: `public/images/projects/`.
 - Demo videos: `public/videos/crucible-launch.mp4`, `public/videos/finrag-demo.mp4`, `public/videos/crucible-demo.mp4`.
 - Case study, projects, timeline and profile copy: `src/content/`.
