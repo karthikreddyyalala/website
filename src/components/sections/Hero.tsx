@@ -83,7 +83,7 @@ export function Hero() {
           >
             <div className="intro-wipe overflow-hidden rounded-[18px]">
             <Image
-              src="/images/profile.webp"
+              src="/images/hero-headshot.webp"
               alt="Karthik Reddy Yalala"
               width={1000}
               height={1000}
